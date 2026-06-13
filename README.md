@@ -13,20 +13,30 @@ The project focuses on API integration, asynchronous JavaScript, dynamic content
 
 ## 📌 Features
 ✅ NASA Astronomy Picture of the Day (APOD)
+
 ✅ Upcoming space launches and missions
+
 ✅ Interactive planetary explorer
+
 ✅ Dynamic data fetching from multiple APIs
+
 ✅ Real-time content rendering with JavaScript
+
 ✅ Responsive design across all devices
+
 ✅ Clean and modern space-inspired UI
+
 ✅ Well-structured and maintainable code
 
 ---
 
 ## 🛠️ Tech Stack
 **HTML5** — page structure and content
+
 **JavaScript (ES6+)** — dynamic functionality and API handling
+
 **Tailwind** — responsive UI components and layout
+
 **REST APIs** — fetching real-time space data
 
 ---
@@ -47,7 +57,7 @@ The project focuses on API integration, asynchronous JavaScript, dynamic content
 - Space Launch APIs
 - Solar System & Planetary Data APIs
 
-# API Documentation
+### API Documentation
 🔗 https://documenter.getpostman.com/view/24475784/2sB3dPTAiu
 ---
 
